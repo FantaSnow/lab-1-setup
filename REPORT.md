@@ -5,8 +5,8 @@
 
 ## Посилання
 
-- GitHub репозиторій: `https://github.com/<username>/lab-1-setup`
-- GitHub Pages: `https://<username>.github.io/lab-1-setup/`
+- GitHub репозиторій: `https://github.com/FantaSnow/lab-1-setup`
+- GitHub Pages: `https://FantaSnow.github.io/lab-1-setup/`
 - Vercel: `https://<project-name>.vercel.app`
 
 ## Перевірка лінтера
