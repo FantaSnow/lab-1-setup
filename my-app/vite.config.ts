@@ -1,8 +1,9 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// https://vite.dev/config/
+const isGithubActions = process.env.GITHUB_ACTIONS === 'true'
+
 export default defineConfig({
-  base: '/lab-1-setup/',
+  base: isGithubActions ? '/lab-1-setup/' : '/',
   plugins: [react()],
 })
